@@ -4,4 +4,4 @@
 
 **Curso**: 2020/2021
 
-![Captura del buscaminas](https://github.com/acanalod01/3-Base-Buscaminas-Github/imagenes/Captura.png)
+![Captura del buscaminas](https://github.com/acanalod01/3-Base-Buscaminas-Github/blob/master/imagenes/Captura.PNG)
